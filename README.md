@@ -1,5 +1,5 @@
 [☭🇷🇺🇧🇾  Хакеры всех стран, соединяйтесь! ☭](https://github.com/Michaelionin/Absolute-Android-hacker-guide/blob/main/README_RU.md)   
 [☭🌍🇬🇧  Hackers of all countries, unite! ☭](https://github.com/Michaelionin/Absolute-Android-hacker-guide/blob/main/README_EN.md)  
-[☭🇨🇺🇲🇽🇪🇸  ¡Hackers de todos los países, uníos! ☭](https://github.com/Michaelionin/Absolute-Android-hacker-guide/blob/main/README_ES.md)  
+[☭🇨🇺🇲🇽🇪🇸 ¡Hackers de todos los países, uníos! ☭](https://github.com/Michaelionin/Absolute-Android-hacker-guide/blob/main/README_ES.md)  
 [☭🇨🇳  各国黑客，联合起来！ ☭](https://github.com/Michaelionin/Absolute-Android-hacker-guide/blob/main/README_CN.md)  
 [☭🇰🇵  만국의 해커여, 단결하라!  ☭](https://github.com/Michaelionin/Absolute-Android-hacker-guide/blob/main/README_DPRK.md) 
